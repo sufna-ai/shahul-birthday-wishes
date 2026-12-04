@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1f4">
+<title>Happy Birthday, Shahul ❤️</title>
+<style>
+:root{--rose:#d85f7b;--deep:#8e3450;--blush:#fff1f4;--cream:#fffaf6;--ink:#573b43}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--blush);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+button{font:inherit;cursor:pointer}.page{min-height:100svh;display:none;position:relative;overflow:hidden;padding:34px 18px 56px}.page.active{display:flex;align-items:center;justify-content:center}
+.wrap{width:min(100%,760px);margin:auto;text-align:center;position:relative;z-index:2}
+.kicker{font:700 11px/1.4 Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(42px,10vw,76px);line-height:.98;margin:16px 0;color:var(--deep);font-weight:500}
+h2{font-size:clamp(30px,7vw,48px);font-weight:500;color:var(--deep);margin:10px 0 14px}
+p{font-size:17px;line-height:1.7}.sub{max-width:520px;margin:0 auto 25px;color:#795c64}
+.btn{border:0;border-radius:99px;padding:14px 25px;background:var(--deep);color:white;box-shadow:0 8px 20px #8e34502a;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.btn.light{background:#fff;color:var(--deep);border:1px solid #f0c6d0}
+.btnrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.heart{color:var(--rose)}.spark{position:absolute;color:#e6a3b2;opacity:.7;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-18px) rotate(10deg)}}
+.hero-photo{width:min(68vw,310px);height:min(68vw,310px);object-fit:cover;border-radius:50%;border:9px solid #fff;box-shadow:0 18px 55px #9c536329;margin:22px auto 12px}
+.balloons{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:540px;margin:35px auto 18px}
+.balloon{border:0;background:transparent;position:relative;min-height:145px;color:var(--deep);font:700 12px Arial}
+.balloon span{display:block;font-size:66px;filter:drop-shadow(0 8px 5px #a54b5b22);transition:.2s}
+.balloon:after{content:"";position:absolute;left:50%;top:85px;height:40px;border-left:1px solid #d89aa8}
+.balloon.popped span{transform:scale(1.35);opacity:0}.balloon.popped:before{content:"✨";position:absolute;left:30%;top:28px;font-size:35px;animation:pop .5s}
+@keyframes pop{from{transform:scale(.2)}to{transform:scale(1.2)}}
+.bouquet{font-size:clamp(65px,15vw,115px);letter-spacing:-.12em;margin:25px auto;animation:sway 3s ease-in-out infinite;transform-origin:bottom}
+@keyframes sway{50%{transform:rotate(5deg)}}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin:25px auto;max-width:640px}
+.photo{background:#fff;padding:8px 8px 24px;box-shadow:0 8px 22px #8e34501c;transform:rotate(var(--r));border-radius:3px}
+.photo img{width:100%;height:220px;object-fit:cover;display:block}.photo:nth-child(3n) img{height:270px}
+.caption{font:12px Arial;color:#956b75;margin-top:9px}
+.letter{background:#fffaf7;border:1px solid #f3d4da;border-radius:18px;padding:clamp(22px,6vw,42px);text-align:left;box-shadow:0 12px 35px #8e345014;max-width:620px;margin:25px auto}
+.letter p{font-size:17px}.signature{font-style:italic;color:var(--deep);font-size:22px;text-align:right}
+.gift{font-size:100px;display:inline-block;animation:bob 2s infinite}@keyframes bob{50%{transform:translateY(-10px)}}
+.footer{font:11px Arial;letter-spacing:.12em;color:#b17b88;margin-top:32px}
+.confetti{position:fixed;top:-20px;z-index:10;pointer-events:none;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.music{position:fixed;right:14px;top:14px;z-index:20;border:1px solid #efc5d0;background:#ffffffdf;color:var(--deep);border-radius:30px;padding:9px 13px;font:12px Arial}
+@media(max-width:520px){.balloons{gap:2px}.balloon{min-height:120px}.balloon span{font-size:53px}.balloon:after{top:70px;height:35px}.photo img{height:170px}.photo:nth-child(3n) img{height:205px}.page{padding-top:55px}}
+</style>
+</head>
+<body>
+<button class="music" id="musicBtn" aria-label="Toggle background music">♫ Music: off</button>
+<section class="page active" id="p1">
+ <span class="spark" style="top:12%;left:9%;font-size:28px">✦</span><span class="spark" style="right:10%;top:20%;font-size:22px">♡</span>
+ <div class="wrap"><div class="kicker">A little surprise, made with love</div>
+ <h1>Happy Birthday,<br><em>Shahul</em> <span class="heart">♥</span></h1>
+ <img class="hero-photo" src="assets/memory-1.jpg" alt="A favourite memory together">
+ <p class="sub">Today is all about you. I made something special to remind you how much you mean to me.</p>
+ <button class="btn" onclick="go(2)">Open your surprise ♥</button>
+ <div class="footer">MADE WITH LOVE · JUST FOR YOU</div></div>
+</section>
+<section class="page" id="p2"><div class="wrap"><div class="kicker">First, a tiny birthday game</div><h2>Pop the balloons!</h2><p class="sub">Tap all four balloons to reveal your birthday wishes.</p>
+ <div class="balloons">
+  <button class="balloon" onclick="pop(this,'May your days be full of joy')"><span>🎈</span>Tap me</button>
+  <button class="balloon" onclick="pop(this,'May every dream find its way to you')"><span>🎈</span>Tap me</button>
+  <button class="balloon" onclick="pop(this,'May you always feel loved')"><span>🎈</span>Tap me</button>
+  <button class="balloon" onclick="pop(this,'And may we make many more memories')"><span>🎈</span>Tap me</button>
+ </div><p id="wish" class="sub" aria-live="polite">Four balloons, four wishes, one very special person.</p>
+ <button class="btn" id="next2" disabled onclick="go(3)">Next surprise →</button></div></section>
+<section class="page" id="p3"><div class="wrap"><div class="kicker">A little something for you</div><h2>Sending you flowers</h2><div class="bouquet">💐</div><p class="sub">If I could, I'd fill your whole day with flowers, hugs, and all the happiness you deserve.</p><button class="btn" onclick="go(4)">Our memories →</button></div></section>
+<section class="page" id="p4"><div class="wrap"><div class="kicker">My favourite place is beside you</div><h2>Our little memories</h2><p class="sub">Every picture holds a moment I want to keep forever.</p><div class="gallery">
+ <div class="photo" style="--r:-2deg"><img src="assets/memory-2.jpg" alt="Together"><div class="caption">My favourite person</div></div>
+ <div class="photo" style="--r:2deg"><img src="assets/memory-3.jpg" alt="A trip together"><div class="caption">Little adventures</div></div>
+ <div class="photo" style="--r:1deg"><img src="assets/memory-4.jpg" alt="A happy moment"><div class="caption">Always smiling with you</div></div>
+ <div class="photo" style="--r:-2deg"><img src="assets/memory-5.jpg" alt="A memory together"><div class="caption">Us, being us</div></div>
+ <div class="photo" style="--r:-1deg"><img src="assets/memory-6.jpg" alt="A special day"><div class="caption">A day to remember</div></div>
+ <div class="photo" style="--r:2deg"><img src="assets/memory-7.jpg" alt="Together"><div class="caption">My forever favourite</div></div>
+ <div class="photo" style="--r:2deg"><img src="assets/memory-8.jpg" alt="A couple photo"><div class="caption">Side by side</div></div>
+ <div class="photo" style="--r:-2deg"><img src="assets/memory-9.jpg" alt="A sweet moment"><div class="caption">More memories to come</div></div>
+ <div class="photo" style="--r:1deg"><img src="assets/memory-10.jpg" alt="A candid couple moment"><div class="caption">My kind of happiness</div></div>
+ </div><button class="btn" onclick="go(5)">One last thing… →</button></div></section>
+<section class="page" id="p5"><div class="wrap"><div class="kicker">A message from my heart</div><h2>For you, Shahul</h2>
+ <div class="letter"><p>Happy Birthday, my love. ❤️</p><p>Thank you for being my partner, my comfort, and the person I get to share life's little moments with. I may not always say it perfectly, but I am grateful for you every single day.</p><p>I hope this new year brings you good health, peace, success, and all the happiness your heart can hold. Whatever life brings, I hope we keep laughing, growing, and making beautiful memories together.</p><p>Today and always, you are so special to me.</p><div class="signature">With all my love, yours ♥</div></div>
+ <button class="btn" onclick="go(6)">Open your final gift 🎁</button></div></section>
+<section class="page" id="p6"><div class="wrap"><div class="kicker">The best gift is us</div><div class="gift">🎁</div><h1>Forever &<br>always, Shahul.</h1><p class="sub">Happy Birthday, my love. Here's to many more birthdays, adventures, and beautiful chapters together. ❤️</p><button class="btn" onclick="celebrate()">Celebrate again ✨</button><div class="footer">I LOVE YOU · TODAY · TOMORROW · ALWAYS</div></div></section>
+<script>
+let current=1, popped=0, audioCtx=null, musicOn=false, melodyTimer=null;
+function go(n){document.getElementById('p'+current).classList.remove('active');current=n;document.getElementById('p'+n).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(n===6)confetti();}
+function pop(el,msg){if(el.classList.contains('popped'))return;el.classList.add('popped');el.disabled=true;popped++;document.getElementById('wish').textContent=msg+' ♥';if(popped===4){document.getElementById('next2').disabled=false;document.getElementById('next2').style.opacity=1;document.getElementById('wish').textContent='All four wishes are yours, Shahul! ♥';}}
+function confetti(){const chars=['♥','✦','✿','♡','•'];for(let i=0;i<45;i++){let e=document.createElement('span');e.className='confetti';e.textContent=chars[Math.floor(Math.random()*chars.length)];e.style.left=Math.random()*100+'vw';e.style.color=['#d85f7b','#e6a3b2','#b67c8a','#f2bd91'][i%4];e.style.fontSize=(12+Math.random()*18)+'px';e.style.animationDuration=(2.4+Math.random()*2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),5000);}}
+function celebrate(){confetti();go(1);}
+const musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',()=>{if(!musicOn){try{audioCtx=new (window.AudioContext||window.webkitAudioContext)();musicOn=true;musicBtn.textContent='♫ Music: on';playTune();}catch(e){musicBtn.textContent='♫ Audio unavailable';}}else{musicOn=false;clearTimeout(melodyTimer);if(audioCtx)audioCtx.suspend();musicBtn.textContent='♫ Music: off';}});
+function playTune(){if(!musicOn||!audioCtx)return;if(audioCtx.state==='suspended')audioCtx.resume();const notes=[523.25,659.25,783.99,659.25,587.33,659.25,698.46,587.33];let idx=0;function note(){if(!musicOn)return;let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=notes[idx++%notes.length];g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.04);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.38);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.4);melodyTimer=setTimeout(note,470);}note();}
+</script>
+</body></html>
